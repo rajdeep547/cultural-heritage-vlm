@@ -1,0 +1,42 @@
+# Core ML Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.37.0
+accelerate>=0.21.0
+peft>=0.7.0
+bitsandbytes>=0.41.0
+
+# Dataset & Processing
+datasets>=2.12.0
+pillow>=9.5.0
+opencv-python>=4.8.0
+scikit-image>=0.20.0
+
+# Training Utilities
+deepspeed>=0.11.0
+tensorboard>=2.13.0
+wandb>=0.15.0
+mlflow>=2.5.0
+
+# Qwen-Specific
+qwen-vl-utils
+
+# Data Handling
+pandas>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+tqdm>=4.65.0
+
+# Multilingual Support
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Evaluation
+evaluate>=0.4.0
+rouge-score>=0.1.2
+sacrebleu>=2.4.0
+
+# Optional: For deployment
+gradio>=3.50.0
+fastapi>=0.100.0
+uvicorn>=0.23.0

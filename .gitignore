@@ -1,0 +1,67 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Training outputs (keep this - it contains your model!)
+# outputs/  # Commented out to include model weights
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data (keep sample images, exclude large datasets)
+data/images/*.jpg
+data/images/*.png
+!data/images/artifact_*.jpg
+!data/images/artifact_*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Checkpoints (keep final model only)
+outputs/checkpoints/
+!outputs/checkpoints/final_lora_adapter/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

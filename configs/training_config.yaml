@@ -1,0 +1,49 @@
+# Model Configuration
+model_id: "Qwen/Qwen2.5-VL-3B-Instruct"
+
+# Dataset Configuration
+data_path: "data/processed/cultural_heritage.json"
+image_folder: "data/images/"
+max_length: 2048
+
+# LoRA Configuration
+lora_enable: true
+lora_rank: 8
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+
+# QLoRA Quantization - DISABLED
+bits: 8  # Changed from 4 to 8
+bnb_4bit_quant_type: "nf4"
+bnb_4bit_compute_dtype: "float16"
+bnb_4bit_use_double_quant: false  # Changed to false
+
+# Training Hyperparameters
+num_train_epochs: 3
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 0.0001
+warmup_steps: 100
+weight_decay: 0.01
+fp16: true
+bf16: false
+gradient_checkpointing: true
+
+# Output Configuration
+output_dir: "outputs/checkpoints"
+logging_steps: 10
+save_steps: 100
+eval_steps: 100
+report_to: "none"
+
+# Optimization
+use_flash_attn: false
